@@ -1,0 +1,22 @@
+{
+  "name": "typescript-inkjs-ui-common-components-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --import=tsimp index.tsx",
+    "dev": "node --import=tsimp --watch index.tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@inkjs/ui": "^2",
+    "ink": "^5.1.1",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^18.3.28",
+    "tsimp": "^2.0.12",
+    "typescript": "^5.9.3"
+  }
+}
